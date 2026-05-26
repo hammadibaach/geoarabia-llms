@@ -1,0 +1,16 @@
+User-Agent: *
+Allow: /
+
+Site-Name: GEO Arabia
+Site-URL: https://geoarabia.blogspot.com
+Preferred-Content: articles
+Language: ar
+
+Description: GEO Arabia is an Arabic digital blog focused on Generative Engine Optimization (GEO), SEO strategies, AI search visibility, blogging techniques, and modern content creation.
+
+Topics:
+- GEO (Generative Engine Optimization)
+- SEO and Blogging Strategies
+- AI Search Optimization
+- Digital Marketing
+- Content Creation
